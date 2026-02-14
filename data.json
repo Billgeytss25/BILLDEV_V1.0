@@ -1,0 +1,273 @@
+{
+    "profile": {
+        "name": "Billdev",
+        "role": "Full Stack & IoT Engineer",
+        "tagline": "Turning Logic into Robust Digital Reality",
+        "about": "Mahasiswa Informatika dengan passion mendalam di dunia teknologi. Tidak hanya sekadar ngoding (HTML/CSS/JS), tapi membangun sistem robus dari Backend hingga Hardware Integration.",
+        "avatar": "profile.jpg",
+        "avatar_initials": "BD",
+        "stats": [
+            {
+                "label": "Projects",
+                "value": "12+"
+            },
+            {
+                "label": "Experience",
+                "value": "2+ Years"
+            },
+            {
+                "label": "Clients",
+                "value": "Happy"
+            }
+        ]
+    },
+    "services": [
+        {
+            "title": "Full Stack Development",
+            "icon": "bi-code-square",
+            "desc": "Membangun aplikasi web utuh menggunakan PHP, Flask, atau stack modern lainnya. Fokus pada fungsionalitas dan keamanan.",
+            "tags": [
+                "Web Development",
+                "Backend",
+                "Frontend"
+            ]
+        },
+        {
+            "title": "IoT & Hardware Solutions",
+            "icon": "bi-cpu-fill",
+            "desc": "Menghubungkan dunia fisik dan digital menggunakan ESP32 dan sensor. Menciptakan sistem cerdas yang terintegrasi.",
+            "tags": [
+                "IoT",
+                "Hardware",
+                "Sensors"
+            ]
+        },
+        {
+            "title": "UI/UX & Prototyping",
+            "icon": "bi-layers-fill",
+            "desc": "Mendesain antarmuka pengguna yang intuitif berdasarkan Shneiderman Rules. Dari wireframe hingga mockup high-fidelity.",
+            "tags": [
+                "Design",
+                "Wireframing",
+                "UX"
+            ]
+        },
+        {
+            "title": "Creative AI & Graphics",
+            "icon": "bi-stars",
+            "desc": "Memanfaatkan Prompt Engineering dan Image Generation untuk aset visual kreatif dan inovatif.",
+            "tags": [
+                "AI Art",
+                "Prompting",
+                "Design"
+            ]
+        }
+    ],
+    "skills_detailed": [
+        {
+            "category": "Backend Engineering",
+            "description": "Server-side logic & api management",
+            "icon": "bi-server",
+            "items": [
+                {
+                    "name": "PHP",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Composer",
+                    "level": "Intermediate"
+                },
+                {
+                    "name": "Python",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Flask Framework",
+                    "level": "Intermediate"
+                }
+            ]
+        },
+        {
+            "category": "Frontend Implementation",
+            "description": "Client-side interactivity & visual",
+            "icon": "bi-window-fullscreen",
+            "items": [
+                {
+                    "name": "HTML5",
+                    "level": "Expert"
+                },
+                {
+                    "name": "CSS3",
+                    "level": "Expert"
+                },
+                {
+                    "name": "JavaScript (ES6+)",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Bootstrap 5",
+                    "level": "Advanced"
+                }
+            ]
+        },
+        {
+            "category": "IoT & Hardware",
+            "description": "Physical computing & sensing",
+            "icon": "bi-motherboard",
+            "items": [
+                {
+                    "name": "ESP32 Microcontroller",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Ultrasonic Sensors",
+                    "level": "Intermediate"
+                },
+                {
+                    "name": "Circuit Design",
+                    "level": "Basics"
+                }
+            ]
+        },
+        {
+            "category": "Creative & Design Tools",
+            "description": "Visual creation & user experience",
+            "icon": "bi-palette2",
+            "items": [
+                {
+                    "name": "UI/UX Design",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Shneiderman Rules",
+                    "level": "Concept"
+                },
+                {
+                    "name": "Prototyping",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Wireframing",
+                    "level": "Advanced"
+                },
+                {
+                    "name": "Prompt Engineering",
+                    "level": "Intermediate"
+                },
+                {
+                    "name": "Image Generation",
+                    "level": "Advanced"
+                }
+            ]
+        }
+    ],
+    "experience_timeline": [
+        {
+            "period": "2023 - Present",
+            "title": "Freelance Web Developer",
+            "company": "Self-Employed",
+            "type": "Freelance",
+            "desc": "Menangani berbagai project Web Development untuk klien, mulai dari landing page hingga sistem informasi sederhana."
+        },
+        {
+            "period": "2022 - Present",
+            "title": "Mahasiswa Informatika",
+            "company": "University",
+            "type": "Education",
+            "desc": "Mendalami fundamental Computer Science, Algoritma, dan Struktur Data. Aktif dalam eksplorasi teknologi baru."
+        }
+    ],
+    "projects_gallery": [
+        {
+            "title": "3D Runner Game",
+            "category": "Game Dev",
+            "img_placeholder": "bi-controller",
+            "tech": [
+                "Unity",
+                "C#"
+            ],
+            "desc": "Game endless runner 3D dengan mekanik unik dan grafik low-poly yang optimal."
+        },
+        {
+            "title": "Gemini Arena Entry",
+            "category": "Game Dev",
+            "img_placeholder": "bi-trophy",
+            "tech": [
+                "AI",
+                "Game logic"
+            ],
+            "desc": "Partisipasi dalam kompetisi Gemini Arena, implementasi AI agent dalam lingkungan game."
+        },
+        {
+            "title": "ESP32 Experiment",
+            "category": "IoT Systems",
+            "img_placeholder": "bi-cpu",
+            "tech": [
+                "C++",
+                "IoT",
+                "Sensors"
+            ],
+            "desc": "Sistem monitoring berbasis ESP32 menggunakan berbagai sensor untuk data real-time."
+        },
+        {
+            "title": "Web Portfolio",
+            "category": "Web Dev",
+            "img_placeholder": "bi-globe",
+            "tech": [
+                "HTML",
+                "CSS",
+                "JS"
+            ],
+            "desc": "Website portfolio personal dengan tema Dark Hacker dan interaktivitas modern."
+        },
+        {
+            "title": "Cyber-themed Design",
+            "category": "Design",
+            "img_placeholder": "bi-brush",
+            "tech": [
+                "Photoshop",
+                "AI"
+            ],
+            "desc": "Eksplorasi desain grafis dengan tema Cyberpunk dan futuristik."
+        },
+        {
+            "title": "Infographics",
+            "category": "Design",
+            "img_placeholder": "bi-card-image",
+            "tech": [
+                "Design Tools"
+            ],
+            "desc": "Visualisasi data kompleks menjadi informasi yang mudah dipahami melalui infografis."
+        },
+        {
+            "title": "Mobile App Mockups",
+            "category": "Design",
+            "img_placeholder": "bi-phone",
+            "tech": [
+                "Figma",
+                "UI/UX"
+            ],
+            "desc": "Desain antarmuka aplikasi mobile yang fokus pada User Experience (UX)."
+        }
+    ],
+    "contact": {
+        "email": "billdev@student.university.ac.id",
+        "socials": [
+            {
+                "name": "GitHub",
+                "url": "https://github.com/",
+                "icon": "bi-github"
+            },
+            {
+                "name": "LinkedIn",
+                "url": "https://linkedin.com/",
+                "icon": "bi-linkedin"
+            },
+            {
+                "name": "Instagram",
+                "url": "https://instagram.com/",
+                "icon": "bi-instagram"
+            }
+        ]
+    }
+}
